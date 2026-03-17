@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 日志文件
+*.log
+logs/
+
+# 模型文件（大文件）
+*.bin
+*.pt
+*.pth
+*.onnx
+*.h5
+models/
+checkpoints/
+bert_results/
+*.safetensors
+
+# 大型数据文件
+*.parquet
+*.feather
+data/*.csv
+data/*.jsonl
+*.db
+*.sqlite
+
+# Milvus 数据
+milvus_data/
+volumes/
+
+# Redis 数据
+dump.rdb
+appendonly.aof
+
+# 环境变量和敏感信息
+.env
+.env.local
+.env.production
+*.pem
+*.key
+config.ini.local
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/

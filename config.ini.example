@@ -1,0 +1,47 @@
+# 医疗智能问答系统 - 配置文件模板
+# 复制此文件为 config.ini 并填入你的实际配置
+
+[mysql]
+host = localhost
+port = 3306
+user = root
+password = your_password_here
+database = medical_knowledge
+
+[redis]
+host = localhost
+port = 6379
+db = 0
+password = 
+
+[milvus]
+host = localhost
+port = 19530
+collection_name = medical_knowledge
+
+[llm]
+# 本地模型服务地址
+local_model_url = http://localhost:8001/v1
+local_model_name = Qwen/Qwen3.5-4B
+
+# 云端模型配置（可选）
+dashscope_api_key = your_dashscope_key_here
+cloud_model_name = qwen3.5-plus
+
+[retrieval]
+# BM25 相似度阈值
+bm25_threshold = 0.85
+
+# 向量检索返回数量
+top_k = 5
+
+# 候选文档数量
+candidate_m = 3
+
+[cache]
+# Redis 缓存过期时间（秒）
+cache_ttl = 604800
+
+[logging]
+level = INFO
+file = logs/app.log

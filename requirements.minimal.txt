@@ -1,0 +1,28 @@
+# 核心框架
+fastapi==0.115.12
+uvicorn==0.34.2
+pydantic==2.11.3
+pydantic-settings==2.9.1
+
+# 数据库
+redis==5.2.1
+PyMySQL==1.1.1
+pymilvus==2.5.4
+
+# 大模型相关
+openai==1.75.0
+transformers==4.51.3
+torch==2.7.0
+sentence-transformers==4.1.0
+
+# 检索和分词
+rank-bm25==0.2.2
+jieba==0.42.1
+
+# 数据处理
+numpy==1.26.4
+pandas==2.2.3
+
+# 工具库
+python-dotenv==1.0.1
+configparser==7.2.0
